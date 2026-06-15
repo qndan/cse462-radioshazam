@@ -1,0 +1,18 @@
+[project]
+name = "cse462"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "librosa>=0.11.0",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.4",
+    "pyrtlsdr[lib]>=0.4.0",
+    "sounddevice>=0.5.5",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+]
